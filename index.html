@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JS | Crud</title>
+</head>
+<style>
+  #container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+  }
+</style>
+<body>
+  <div id="container"></div>
+  <button id="get">Get All data</button>
+  <button id="one">Get a Product</button>
+  <button id="create">Create data</button>
+
+  <div>
+    <h2>Create New product</h2>
+    <form id="submit"> 
+      <label for="name">ProductName</label>
+      <input type="text" id="name" required><br><br>
+      
+      <label for="price">ProductPrice</label>
+      <input type="number" id="price" required><br><br>
+      
+      <label for="categoryId">CategoryId</label>
+      <input type="number" id="categoryId" required value="1"><br><br>
+      
+      <label for="description">Description</label>
+      <input type="text" id="description" required><br><br>
+      
+      <label for="images">ImageUrl</label>
+      <input type="url" id="images" required><br><br>
+      
+      <button type="submit">Create Product</button>
+      <button type="button" onclick="resetForm()">Cancel</button>
+    </form>
+  </div>
+  
+  <script src="app.js"></script>
+</body>
+</html>
